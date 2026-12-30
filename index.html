@@ -4,70 +4,116 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>RexcelMark Neri Ologuin | Android App Developer</title>
+  <!-- Paste your real Meta domain verification code into content below -->
+  <meta name="facebook-domain-verification" content="YOUR_REAL_CODE_HERE" />
   <style>
-    * { box-sizing: border-box; }
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --surface: #f9fafb;
+      --fg: #1f2937;
+      --heading: #111827;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+      --accent: #2563eb;
+      --badge-bg: #dbeafe;
+      --badge-fg: #1d4ed8;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1020;
+        --surface: #121a2f;
+        --fg: #e5e7eb;
+        --heading: #f9fafb;
+        --muted: #9ca3af;
+        --border: #24304d;
+        --accent: #60a5fa;
+        --badge-bg: #1e3a8a;
+        --badge-fg: #bfdbfe;
+      }
+    }
+
+    /* Fixed invalid "- { ... }" selector to valid universal selector */
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       max-width: 780px;
       margin: 48px auto;
       padding: 0 20px;
-      color: #1f2937;
-      background-color: #ffffff;
+      color: var(--fg);
+      background-color: var(--bg);
       line-height: 1.65;
     }
+
     header {
-      border-bottom: 1px solid #e5e7eb;
+      border-bottom: 1px solid var(--border);
       padding-bottom: 20px;
       margin-bottom: 28px;
     }
+
     h1 {
       font-size: 1.9rem;
       margin: 0 0 6px 0;
-      color: #111827;
+      color: var(--heading);
     }
+
     .tagline {
       margin: 0;
-      color: #4b5563;
+      color: var(--muted);
       font-size: 1rem;
     }
+
     .card {
-      border: 1px solid #e5e7eb;
+      border: 1px solid var(--border);
       border-radius: 12px;
       padding: 22px;
       margin-bottom: 24px;
-      background-color: #f9fafb;
+      background-color: var(--surface);
     }
+
     .card h2 {
       margin: 0 0 8px 0;
       font-size: 1.3rem;
-      color: #111827;
+      color: var(--heading);
     }
+
     .badge {
       display: inline-block;
       font-size: 0.78rem;
       font-weight: 600;
-      color: #1d4ed8;
-      background-color: #dbeafe;
+      color: var(--badge-fg);
+      background-color: var(--badge-bg);
       padding: 3px 10px;
       border-radius: 999px;
       margin-bottom: 12px;
     }
+
     .links a {
       display: inline-block;
       margin-right: 18px;
-      color: #2563eb;
+      color: var(--accent);
       text-decoration: none;
       font-weight: 500;
     }
+
     .links a:hover {
       text-decoration: underline;
     }
+
+    a {
+      color: var(--accent);
+    }
+
     footer {
-      border-top: 1px solid #e5e7eb;
+      border-top: 1px solid var(--border);
       padding-top: 18px;
       margin-top: 36px;
       font-size: 0.9rem;
-      color: #6b7280;
+      color: var(--muted);
     }
   </style>
 </head>
@@ -86,8 +132,8 @@
         manage, and store personal media files locally on their device with a clean and responsive interface.
       </p>
       <div class="links">
-        <a href="/privacy.html">Privacy Policy</a>
-        <a href="/terms.html">Terms of Use</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
       </div>
     </section>
 
@@ -95,7 +141,7 @@
       <h2>Developer &amp; Support Contact</h2>
       <p>
         For app support, feedback, privacy inquiries, or data requests, reach out to:
-        <strong>gagaologuin@gmail.com</strong>
+        <a href="mailto:gagaologuin@gmail.com"><strong>gagaologuin@gmail.com</strong></a>
       </p>
     </section>
   </main>
